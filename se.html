@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Buggy Page</title>
+    <style>
+        body { background-color: lightgrey; font-family: sans-serif;
+        .header-box { color: red; /* Missing closing brace */
+    </style>
+</head>
+<body>
+
+    <h1 class="header-box">Welcome to the Error Zone</h1>
+    
+    <div class="container">
+        <p>This paragraph is fine, but the div never ends.
+        
+    <h2>Check out this list:</h3> <ul>
+        <li>Item 1
+        <li>Item 2 <li>Item 3
+    </ol> <p>Here is a link to nowhere: <a href="www.google.com">Google</a></p> 
+    <img src="imaginary-file.png"> 
+    <button onclick="alert('You clicked me!)">Click Me</button>
+    <section>
+        <p>Can you find the duplicate ID? <span id="unique">Part 1</span></p>
+        <p>I bet you can't. <span id="unique">Part 2</span></p> 
+        </section>
+
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="nom"> 
+        <input type="submit" value="Send"
+    </form> <script>
+        document.write("This is a bad way to add text to a page.");
+        console.log("The page is loaded) // Mistake: Missing closing quote and paren
+    </script>
